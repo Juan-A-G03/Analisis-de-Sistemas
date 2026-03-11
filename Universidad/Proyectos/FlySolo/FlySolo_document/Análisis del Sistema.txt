@@ -1,0 +1,9 @@
+Analisis del Sistema FlySolo
+
+Documentacion del Proyecto:
+  -C.U.
+  -Matriz CRUD
+  -Analisis de Actores
+  -Analisis de Metas
+  -Minutas de Relevamiento
+  -Diagrama E-R
